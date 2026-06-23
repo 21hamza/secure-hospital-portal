@@ -1,0 +1,9 @@
+{
+    "intercept": -0.7728633694647583,
+    "coefficients": {
+        "radius_mean": -4.900394042899509,
+        "texture_mean": 0.17675566934609396,
+        "perimeter_mean": 0.549211179634429,
+        "area_mean": 0.024788068031519495
+    }
+}

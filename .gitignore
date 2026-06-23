@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Security keys
+keys/
+
+# Generated encrypted files
+encrypted_data/
+
+# OS files
+.DS_Store
